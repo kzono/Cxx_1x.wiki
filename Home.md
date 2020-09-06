@@ -18,6 +18,22 @@ C++は　11 以降で大きく変わっている。仕様が広汎でムズカ�
 - [継承コンストラクタ](https://cpprefjp.github.io/lang/cpp11/inheriting_constructors.html)コンストラクタが楽になる。
 - [範囲for文](https://cpprefjp.github.io/lang/cpp11/range_based_for.html)とても便利。
 - [戻り値の型を後置する関数宣言構文](https://cpprefjp.github.io/lang/cpp11/trailing_return_types.html)モダンな言語っぽい！
+- [右辺値参照・ムーブセマンティクス](https://cpprefjp.github.io/lang/cpp11/rvalue_ref_and_move_semantics.html)重要！
+- [初期化子リスト](https://cpprefjp.github.io/lang/cpp11/initializer_lists.html)よく使いそう。
+- [一様初期化](https://cpprefjp.github.io/lang/cpp11/uniform_initialization.html)よく使いそう。
+- [ラムダ式](https://cpprefjp.github.io/lang/cpp11/lambda_expressions.html)重要！
+- [スコープを持つ列挙型](https://cpprefjp.github.io/lang/cpp11/scoped_enum.html)名前の衝突を避けられる。
+- [エイリアステンプレート](https://cpprefjp.github.io/lang/cpp11/alias_templates.html)
+- [overrideとfinal](https://cpprefjp.github.io/lang/cpp11/override_final.html)設計意図を明確にし、事故を防げる。
+- [nullptr](https://cpprefjp.github.io/lang/cpp11/nullptr.html)よく使う。
+- [decltype](https://cpprefjp.github.io/lang/cpp11/decltype.html)タイピング量を減らせる。
+- [constexpr](https://cpprefjp.github.io/lang/cpp11/constexpr.html)実は奥が深いらしい。
+- [auto](https://cpprefjp.github.io/lang/cpp11/auto.html)重要！
+- [UTF-8文字列リテラル](https://cpprefjp.github.io/lang/cpp11/utf8_string_literals.html)
+- []()
+- []()
+- []()
+- []()
 
 
 
