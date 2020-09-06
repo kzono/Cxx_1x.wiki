@@ -30,15 +30,10 @@ C++は　11 以降で大きく変わっている。仕様が広汎でムズカ�
 - [constexpr](https://cpprefjp.github.io/lang/cpp11/constexpr.html)実は奥が深いらしい。
 - [auto](https://cpprefjp.github.io/lang/cpp11/auto.html)重要！
 - [UTF-8文字列リテラル](https://cpprefjp.github.io/lang/cpp11/utf8_string_literals.html)
-- []()
-- []()
-- []()
-- []()
-
 
 
 # 参考URL
 - [cpprefjp - C++日本語リファレンス](https://cpprefjp.github.io/)
-- []()
-- []()
-- []()
+- [江添亮のC++入門](https://ezoeryou.github.io/cpp-intro/)
+- [添亮の詳説C++17](https://ezoeryou.github.io/cpp17book/)
+- [C++ の歩き方 | CppMap¶](https://cppmap.github.io/)
