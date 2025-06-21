@@ -12,3 +12,5 @@
 |Scala | Akka Actor | ビッグデータ、ストリーム処理|
 |Swift | async/await + Actor | iOS 開発|
 |C++| async/await + コルーチン||
+
+- [C++20/23 の導入効果 ～従来との比較～](https://qiita.com/sukimaengineer/items/d431cdf334fab2198599)
